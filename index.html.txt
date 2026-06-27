@@ -82,7 +82,7 @@
 <body>
 
 <header>
-    <h1>Abhishek Rathod</h1>
+    <h1>Abhishek Rajesh Naik</h1>
     <p>Linux Administrator | AWS | DevOps Learner</p>
 </header>
 
