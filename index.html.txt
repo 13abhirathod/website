@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhi Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        header{
+            background:#111827;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#2563eb;
+            padding:10px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+            font-size:18px;
+        }
+
+        section{
+            padding:40px;
+            text-align:center;
+        }
+
+        .home{
+            background:white;
+            min-height:300px;
+        }
+
+        .card{
+            background:white;
+            margin:20px auto;
+            padding:20px;
+            max-width:700px;
+            border-radius:10px;
+            box-shadow:0 0 10px gray;
+        }
+
+        button{
+            background:#2563eb;
+            color:white;
+            padding:12px 25px;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#1d4ed8;
+        }
+
+        footer{
+            background:#111827;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Abhishek Rathod</h1>
+    <p>Linux Administrator | AWS | DevOps Learner</p>
+</header>
+
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+
+<section id="home" class="home">
+    <h2>Welcome To My Website</h2>
+    <p>I am learning Linux Administration, AWS and DevOps.</p>
+    <br>
+    <button onclick="showMessage()">Click Me</button>
+</section>
+
+
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I have hands-on knowledge of Linux server management,
+            users, permissions, networking and cloud technologies.
+        </p>
+    </div>
+</section>
+
+
+<section id="skills">
+    <div class="card">
+        <h2>My Skills</h2>
+        <p>
+            ✔ Linux Administration <br>
+            ✔ AWS Cloud <br>
+            ✔ Shell Scripting <br>
+            ✔ Git & DevOps Basics
+        </p>
+    </div>
+</section>
+
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: naikabhishek2002234@gmail.com</p>
+        <p>Phone: 9370781387</p>
+    </div>
+</section>
+
+
+<footer>
+    <p>© 2026 Abhi Portfolio</p>
+</footer>
+
+
+<script>
+function showMessage(){
+    alert("Thank you for visiting my website!");
+}
+</script>
+
+
+</body>
+</html>
